@@ -4,7 +4,7 @@ A free, lightweight BitTorrent client for Android. No ads, tracking, subscriptio
 
 ## Download
 
-[GitHub Releases](https://github.com/protmn-ops/Current-Releases/releases)
+[Download the latest APK](https://github.com/protmn-ops/Current-Releases/releases/latest/download/Current.apk) · [All releases](https://github.com/protmn-ops/Current-Releases/releases)
 
 Android 9 or later. Signed universal APK for ARM64, ARM32, x86 and x86_64.
 
@@ -32,3 +32,7 @@ SHA-256 of the signed APK:
 `7ada6200ccb49f7322b9799fc81310d8158ac5e1223e9c3294de8a5e028b5cbd`
 
 This repository distributes releases; application source code is not yet public.
+
+## Third-party licenses
+
+[License notices and upstream source links](THIRD_PARTY_NOTICES.txt).
