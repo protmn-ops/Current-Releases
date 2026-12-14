@@ -23,11 +23,11 @@ Current contains no advertising or analytics SDKs. BitTorrent connections can ex
 
 Questions and bug reports: protmn@gmail.com
 
-[Optional support via Boosty](https://boosty.to/protmn). Donations do not unlock any features.
+[Optional support via Boosty](https://boosty.to/protmn/donate). Donations do not unlock any features.
 
-## Current 0.2.6 (17)
+## APK verification
 
-SHA-256 of the signed APK:
+Use the SHA-256 checksum provided with each new release when available. For the original 0.2.6 (17) APK, the SHA-256 is:
 
 `7ada6200ccb49f7322b9799fc81310d8158ac5e1223e9c3294de8a5e028b5cbd`
 
